@@ -5,6 +5,9 @@ import { join } from "node:path";
 // Twist: the butter is browned first (nutty, toasted-hazelnut aroma) and
 // white miso replaces soy sauce, so the honey butter becomes a deeper,
 // rounder salty-sweet lacquer; sesame seeds stick while it is still hot.
+// Browning guard: stop the moment the butter foams amber, that cue keeps a
+// first-timer from burning it; white miso (not yellow or red) keeps the
+// lacquer sweet instead of salty.
 const entry = `Midnight Brown-Butter Miso-Honey Toast
 
 One thick slice of white bread. Butter, white miso, honey, sesame seeds.
